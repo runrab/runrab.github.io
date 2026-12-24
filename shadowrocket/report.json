@@ -1,10 +1,13 @@
 {
-  "generated_at": "2026-12-24T06:01:59Z",
+  "generated_at": "2026-12-24T13:54:33Z",
   "total": 50,
   "regions": {
-    "HK": 18,
-    "KR": 12,
-    "JP": 20
+    "HK": 7,
+    "TW": 2,
+    "KR": 1,
+    "SG": 12,
+    "JP": 13,
+    "US": 15
   },
   "criteria": "Shadowrocket-compatible URI; primary tested upstream; TCP 3 attempts and require >=2 successes",
   "warning": "TCP success is not a complete end-to-end proxy handshake; primary source is prioritized because it performs Mihomo proxy connectivity tests."
