@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T06:53:54Z",
+  "generated_at": "2027-01-01T19:53:15Z",
   "total": 50,
   "regions": {
-    "HK": 5,
+    "HK": 4,
     "TW": 1,
     "KR": 4,
     "SG": 12,
-    "JP": 13,
+    "JP": 14,
     "US": 15
   },
   "criteria": "Shadowrocket-compatible URI; primary tested upstream; TCP 3 attempts and require >=2 successes",
